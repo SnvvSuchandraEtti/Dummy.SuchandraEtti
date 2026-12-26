@@ -169,27 +169,7 @@ const Footer: React.FC = () => {
                   </a>
                 </motion.li>
                 
-                <motion.li
-                  initial={{ opacity: 0, y: 10 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.3, delay: 0.4 }}
-                  viewport={{ once: true }}
-                  className="group"
-                >
-                  <a 
-                    href="tel:+917989635988" 
-                    className="text-muted-foreground hover:text-primary transition-colors inline-flex items-center space-x-2 group"
-                  >
-                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300">
-                      <Phone className="h-4 w-4" />
-                    </span>
-                    <span className="flex flex-col">
-                      <span className="text-xs text-white/50">Phone</span>
-                      <span className="group-hover:text-primary transition-colors">+91 7989635988</span>
-                    </span>
-                    <ExternalLink className="h-3 w-3 opacity-0 group-hover:opacity-100 transform translate-x-0 group-hover:translate-x-1 transition-all" />
-                  </a>
-                </motion.li>
+                {/* Phone number removed from public snapshot; contact via email. */}
                 
                 <motion.li
                   initial={{ opacity: 0, y: 10 }}
