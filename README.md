@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="screenshots/hero-banner.svg" alt="Portfolio v1 Archive" width="100%" />
+</p>
+
 # Dummy.SuchandraEtti (Earlier Portfolio Snapshot)
 
 **Type:** Archived snapshot — earlier version (React / Vite / TypeScript / shadcn/ui)
